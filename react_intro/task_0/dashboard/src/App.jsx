@@ -14,7 +14,7 @@ function App() {
       </main>
 
       <footer className="App-footer">
-        <p>copyright - Holberton School</p>
+        <p>Copyright - Holberton School</p>
       </footer>
     </div>
   );
