@@ -2,12 +2,10 @@ import './App.css';
 import logo from './assets/holberton-logo.jpg';
 
 function App() {
-  const year = new Date().getFullYear();
-
   return (
     <>
       <header className="App-header">
-        <img src={logo} alt="holberton logo" />
+        <img src={logo} alt="Holberton logo" />
         <h1>School dashboard</h1>
       </header>
 
@@ -16,7 +14,7 @@ function App() {
       </main>
 
       <footer className="App-footer">
-        <p>Copyright {year} - Holberton School</p>
+        <p>Copyright - Holberton School</p>
       </footer>
     </>
   );
