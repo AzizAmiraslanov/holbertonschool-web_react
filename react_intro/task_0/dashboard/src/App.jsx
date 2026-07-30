@@ -6,16 +6,18 @@ function App() {
 
   return (
     <>
-      <div className="App-header">
+      <header className="App-header">
         <img src={logo} alt="holberton logo" />
         <h1>School dashboard</h1>
-      </div>
-      <div className="App-body">
+      </header>
+
+      <main className="App-body">
         <p>Login to access the full dashboard</p>
-      </div>
-      <div className="App-footer">
-        <p>Copyright {year} - holberton School</p>
-      </div>
+      </main>
+
+      <footer className="App-footer">
+        <p>Copyright {year} - Holberton School</p>
+      </footer>
     </>
   );
 }
