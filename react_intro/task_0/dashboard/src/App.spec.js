@@ -20,6 +20,7 @@ describe('App component', () => {
   test('renders the footer paragraph with the copyright text', () => {
     render(<App />);
     const footerText = screen.getByText(/copyright \d{4} - holberton school/i);
+    expect(footerText.closest('footer')).toBeInTheDocument();
     expect(footerText).toBeInTheDocument();
   });
 
