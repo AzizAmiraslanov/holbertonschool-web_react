@@ -1,22 +1,24 @@
-import React from 'react';
-import logo from './logo.jpg';
+import './App.css';
+import logo from './assets/holberton-logo.jpg';
 
 function App() {
   return (
-    <>
-      <header>
-        <img src={logo} alt="Holberton logo" />
+    <div className="App">
+      <div className="App-header">
+        <img src={logo} alt="holberton logo" />
         <h1>School dashboard</h1>
-      </header>
+      </div>
 
-      <main>
+      <div className="App-body">
         <p>Login to access the full dashboard</p>
-      </main>
+      </div>
 
-      <footer>
-        <p>Copyright - Holberton School</p>
-      </footer>
-    </>
+      <div className="App-footer">
+        <p>
+          Copyright {new Date().getFullYear()} - Holberton School
+        </p>
+      </div>
+    </div>
   );
 }
 
