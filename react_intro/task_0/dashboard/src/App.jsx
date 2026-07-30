@@ -1,21 +1,21 @@
 import './App.css';
-import logo from './assets/holberton-logo.jpg';
+import holbertonLogo from './assets/holberton-logo.jpg';
 
 function App() {
   return (
     <>
-      <header className="App-header">
-        <img src={logo} alt="Holberton logo" />
+      <div className="App-header">
+        <img src={holbertonLogo} alt="holberton logo" />
         <h1>School dashboard</h1>
-      </header>
+      </div>
 
-      <main className="App-body">
+      <div className="App-body">
         <p>Login to access the full dashboard</p>
-      </main>
+      </div>
 
-      <footer className="App-footer">
-        <p>Copyright - Holberton School</p>
-      </footer>
+      <div className="App-footer">
+        <p>Copyright {new Date().getFullYear()} - holberton School</p>
+      </div>
     </>
   );
 }
