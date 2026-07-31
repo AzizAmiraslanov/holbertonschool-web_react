@@ -14,7 +14,7 @@ function App() {
       </main>
 
       <footer className="App-footer">
-        <p>Copyright - Holberton School</p>
+        <p>Copyright {new Date().getFullYear()} - holberton School</p>
       </footer>
     </div>
   );
